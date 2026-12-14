@@ -2698,6 +2698,14 @@ const SURD_DATA = {
   // News Section, award/paper/event
   news: [
     {
+      date: "2026.12.12",
+      category: "Award",
+      titleKr: "신혜형, 박서현 석사과정, 한국지역학회 후기학술대회에서 논문 발표 및 우수논문상 수상 ",
+      titleEn: "Master's students Hye-hyung Shin and Seo-hyun Park Present Papers and Park Receive Best Paper Award at KRSA Fall Conference",
+      descKr: "2026년 한국지역학회 후기학술대회에서 신혜형, 박서현 석사과정 학생이 논문을 발표하고 박서현 학생이 우수논문상을 수상했습니다.",
+      descEn: "Master's students Hye-hyung Shin and Seo-hyun Park presented papers at the KRSA Fall Conference held at Konkuk University, and Seo-hyun Park received the Best Paper Award."
+    },
+    {
       date: "2026.11.14",
       category: "Award",
       titleKr: "이채은 석사과정, 한국도시부동산학회 추계학술대회 우수논문상 수상",
@@ -2723,7 +2731,7 @@ const SURD_DATA = {
     },
     {
       date: "2026.08.18",
-      category: "Event",
+      category: "Award",
       titleKr: "이이주 박사수료 외 4명, ICAPPS에서 논문 발표 및 우수논문상 수상",
       titleEn: "ICAPPS 2026 Participation and Paper Presentation by Dr. Lee and 4 others",
       descKr: "인도네시아 자카르타에서 개최된 ICAPPS 2026에서 이이주 박사수료(우수논문상), 이채은, 이은지, 정윤재, 황해운 학생이 논문을 발표했습니다.",
