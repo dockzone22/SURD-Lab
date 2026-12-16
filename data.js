@@ -207,13 +207,6 @@ const SURD_DATA = {
     ],
     phd: [
       {
-        nameKr: "김성호",
-        nameEn: "Seongho Kim",
-        roleKr: "박사과정 (졸업)",
-        roleEn: "Ph.D.",
-        type: "full-time"
-      },
-      {
         nameKr: "김은광",
         nameEn: "Eunkwang Kim",
         roleKr: "박사과정 (수료)",
